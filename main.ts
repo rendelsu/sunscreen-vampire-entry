@@ -5,7 +5,9 @@ process.umask(0o022);
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 const outFile = join(outDir, "entry.txt");
-const text = "One coat at dusk, and sunrise becomes a view instead of a funeral — SPF 100, garlic-free.";
+const pitch = "One coat at dusk turns sunrise into a view, not a funeral";
+const proof = "SPF 100, garlic-free, coffin-optional.";
+const text = pitch + " — " + proof;
 
 mkdirSync(outDir, { recursive: true, mode: 0o755 });
 writeFileSync(outFile, text + "\n", "utf8");
